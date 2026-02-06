@@ -1,0 +1,15 @@
+tweet,sentiment
+"I love this product, it is amazing!",positive
+"This is the worst experience ever",negative
+"I am very happy today",positive
+"I hate waiting in long lines",negative
+"It is an average day",neutral
+"The service was okay, not great",neutral
+"Absolutely fantastic performance!",positive
+"Terrible customer support",negative
+"I'm feeling fine",neutral
+"This made my day better",positive
+"I am disappointed with the results",negative
+"Nothing special about this",neutral
+"Great quality and fast delivery",positive
+"Bad quality product",negative
